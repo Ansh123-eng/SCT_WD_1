@@ -5,7 +5,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Fashion Landing Page</title>
   <style>
-    /* Reset & Base */
     * {
       margin: 0;
       padding: 0;
@@ -19,7 +18,6 @@
   color: #eee;
     }
 
-    /* Navbar */
     nav {
   position: fixed;
   top: 0;
@@ -62,7 +60,6 @@
   border-bottom: 2px solid #e91e63;
     }
 
-    /* Hero Section */
     .hero {
   height: 100vh;
   background: url('https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=1950&q=80') no-repeat center center/cover;
@@ -81,7 +78,6 @@
       font-size: 1.2rem;
     }
 
-    /* Section Styling */
     section {
       padding: 100px 50px;
     }
@@ -92,7 +88,6 @@
     .about-card {
   display: flex;
   flex-direction: row;
-  /* align-items: center; */
   justify-content: space-around;
   width: 100%;
 }
@@ -217,7 +212,6 @@
 </head>
 <body>
 
-  <!-- Navbar -->
   <nav id="navbar">
     <span style="display:flex;align-items:center;font-size:2rem;font-family:'Segoe Script','Brush Script MT',cursive;color:#e91e63;text-shadow:2px 2px 8px #000,0 0 2px #e91e63;">
       <svg width="36" height="36" viewBox="0 0 36 36" style="margin-right:10px"><circle cx="18" cy="18" r="16" fill="#e91e63" stroke="#fff" stroke-width="2"/><text x="18" y="23" text-anchor="middle" font-size="13" fill="#fff" font-family="Segoe Script, cursive">FH</text></svg>
@@ -231,7 +225,6 @@
     </ul>
   </nav>
 
-  <!-- Hero -->
   <section class="hero" id="home">
     <div>
       <h1>Discover Your Style</h1>
@@ -239,7 +232,6 @@
     </div>
   </section>
 
-  <!-- Collection (moved up) -->
   <section class="collection" id="collection">
     <h2 style="color:#e91e63;font-size:2.5rem;letter-spacing:2px;">Our Collection</h2>
     <p style="font-size:1.2rem;color:#eee;margin-bottom:18px;">Browse the latest arrivals in our fashion line</p>
@@ -263,7 +255,6 @@
     </div>
   </section>
 
-  <!-- About (moved down and enhanced) -->
   <section class="about" id="about">
     <div class="about-card">
       <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=600&q=80" alt="About Fashion Hub" class="about-img">
@@ -296,7 +287,6 @@
 
 
   <script>
-    // Navbar scroll effect
     window.addEventListener("scroll", function() {
       const navbar = document.getElementById("navbar");
       if(window.scrollY > 50){
@@ -309,3 +299,4 @@
 
 </body>
 </html>
+
